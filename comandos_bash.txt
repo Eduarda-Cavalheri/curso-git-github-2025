@@ -3,3 +3,4 @@ pws
 cd
 cat
 rm 
+rm -rf
